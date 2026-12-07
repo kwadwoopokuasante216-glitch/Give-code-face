@@ -1,3 +1,4 @@
+Give code face
 Kwadwo Asante Opoku
 Cohort C    
 Chosen brief = Quiz game 
@@ -25,5 +26,12 @@ TESTING RESULTS
 I can recognise my original questions, correct answers, if/else conditions and scoring system in the app. The input() and print() statements changed into texts fields and on scren messages. 
 The app gave the same answers as my Python program because the original conditions were maintained.The AI added a welcome screen, Next Question button, mobile-friendly design and final score screen.
 These additions were useful but not originally requested.Students and teachers could use the app for quizzes. Before sharing it, I would test it on different devices and ensure everything works correctly.
+
+
+## SCREENSHOTS 
+
+![ Quiz home page](screenshots/quiz-home.png) 
+
+
 
 
